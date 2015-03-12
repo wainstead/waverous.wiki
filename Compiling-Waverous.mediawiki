@@ -1,8 +1,6 @@
-#summary Compiling and running Waverous LambdaMOO
+Compiling and running Waverous LambdaMOO
 
 Clone the Git repository and run configure:
-
-`git clone https://yourusername@code.google.com/p/waverous/ `
 
 `cd waverous/server`
 
