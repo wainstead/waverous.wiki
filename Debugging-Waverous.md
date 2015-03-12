@@ -1,4 +1,4 @@
-#summary Running the server in GDB
+Running the server in GDB
 
 Compile the server with the '-g' flag:
 
