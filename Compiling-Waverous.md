@@ -1,4 +1,4 @@
-Compiling and running Waverous LambdaMOO
+*Compiling and running Waverous LambdaMOO*
 
 Clone the Git repository and run configure:
 
