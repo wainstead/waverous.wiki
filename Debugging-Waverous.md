@@ -17,4 +17,4 @@ gdb --annotate=3 --args ./moo databases/LambdaCore-12Apr99.db databases/my.db
 
 (Or whichever database you prefer to use). Before you type 'run' type 'break main' to set a breakpoint at the start of main() in server.c.
 
-See also: HackingWaverous
+See also: [[Hacking Waverous]]
