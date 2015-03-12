@@ -1,6 +1,6 @@
 Welcome to the waverous wiki!
 
-* CompilingWaverous
+* [[Compiling Waverous]]
 * DebuggingWaverous
 * HackingWaverous
 * LambdaMOODatabaseStructure
